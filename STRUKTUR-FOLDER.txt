@@ -1,0 +1,10 @@
+uas rekayasa/
+├── app/Models/
+├── app/Http/Controllers/
+│   └── Api/
+├── database/migrations/
+├── database/seeders/
+├── resources/views/
+├── routes/
+├── README.txt
+└── STRUKTUR-FOLDER.txt
